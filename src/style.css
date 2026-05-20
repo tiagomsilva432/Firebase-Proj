@@ -1,0 +1,187 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font: 16px/1.4 system-ui, sans-serif;
+  background: #fff;
+  color: #000;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+h1, h2 {
+  margin: 0 0 16px;
+  font-weight: 600;
+}
+
+h1 { font-size: 28px; }
+h2 { font-size: 20px; }
+
+input {
+  display: block;
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 8px;
+  border: 1px solid #000;
+  background: #fff;
+  color: #000;
+  font: inherit;
+}
+
+button {
+  padding: 8px 14px;
+  border: 1px solid #000;
+  background: #fff;
+  color: #000;
+  cursor: pointer;
+  font: inherit;
+}
+
+button:hover {
+  background: #000;
+  color: #fff;
+}
+
+button.link {
+  border: none;
+  background: none;
+  padding: 0;
+  text-decoration: underline;
+  font: inherit;
+  color: #000;
+  cursor: pointer;
+}
+
+button.link:hover {
+  background: none;
+  color: #000;
+  font-weight: 600;
+}
+
+.auth-page {
+  max-width: 360px;
+  margin: 80px auto;
+  padding: 24px;
+  border: 1px solid #000;
+}
+
+.auth-page p {
+  margin-top: 16px;
+  font-size: 14px;
+}
+
+#appView {
+  display: flex;
+  min-height: 100vh;
+}
+
+#sidebar {
+  width: 220px;
+  border-right: 1px solid #000;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+#profilePhoto {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #000;
+  background: #fff;
+}
+
+#profileEmail {
+  margin: 0;
+  font-size: 14px;
+  word-break: break-all;
+  text-align: center;
+}
+
+#notesArea {
+  flex: 1;
+  padding: 20px 32px;
+}
+
+.note-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.note-form input {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+#notesList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.note-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  border: 1px solid #000;
+  margin-bottom: 8px;
+}
+
+.note-item span {
+  flex: 1;
+  word-break: break-word;
+}
+
+.btn-delete,
+.btn-edit {
+  padding: 4px 10px;
+}
+
+.note-item input {
+  flex: 1;
+  margin: 0;
+}
+
+dialog {
+  border: 1px solid #000;
+  background: #fff;
+  color: #000;
+  padding: 20px;
+  min-width: 280px;
+  font: inherit;
+}
+
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+dialog p {
+  margin: 0 0 16px;
+}
+
+.popup-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+@media (max-width: 720px) {
+  #appView {
+    flex-direction: column;
+  }
+  #sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #000;
+  }
+}

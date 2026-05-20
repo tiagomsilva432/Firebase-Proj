@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Firebase Auth Aula</title>
+</head>
+<body>
+
+  <div id="authLogin" class="auth-page">
+    <h1>Login</h1>
+    <input type="email" id="loginEmail" placeholder="Email">
+    <input type="password" id="loginPassword" placeholder="Password">
+    <button id="btnLogin">Entrar</button>
+    <p>Não tens conta? <button class="link" id="goRegister">Criar conta</button></p>
+  </div>
+
+  <div id="authRegister" class="auth-page" hidden>
+    <h1>Registo</h1>
+    <input type="email" id="registerEmail" placeholder="Email">
+    <input type="password" id="registerPassword" placeholder="Password">
+    <input type="url" id="registerPhotoURL" placeholder="URL da foto (opcional)">
+    <button id="btnRegister">Criar Conta</button>
+    <p>Já tens conta? <button class="link" id="goLogin">Entrar</button></p>
+  </div>
+
+  <div id="appView" hidden>
+    <aside id="sidebar">
+      <img id="profilePhoto" alt="Foto de perfil">
+      <p id="profileEmail"></p>
+      <button id="btnReset">Limpar notas</button>
+      <button id="btnLogout">Logout</button>
+    </aside>
+
+    <main id="notesArea">
+      <h2>As minhas notas</h2>
+      <div class="note-form">
+        <input type="text" id="noteInput" placeholder="Escreve uma nota...">
+        <button id="btnAddNote">Adicionar</button>
+      </div>
+      <ul id="notesList"></ul>
+    </main>
+  </div>
+
+  <dialog id="infoPopup">
+    <p id="infoMessage"></p>
+    <div class="popup-actions">
+      <button id="infoOk">OK</button>
+    </div>
+  </dialog>
+
+  <dialog id="confirmPopup">
+    <p id="confirmMessage"></p>
+    <div class="popup-actions">
+      <button id="confirmCancel">Cancelar</button>
+      <button id="confirmOk">OK</button>
+    </div>
+  </dialog>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
